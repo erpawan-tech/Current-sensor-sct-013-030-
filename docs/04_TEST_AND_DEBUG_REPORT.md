@@ -84,7 +84,7 @@ Instruments: reference clamp meter (model and accuracy not recorded; one decimal
 
 The drop appeared as soon as the load was on and disappeared as soon as it was removed (R: 1493.7 -> 1508.0 mV within one 10 s log interval). A zener leakage that grows on the positive signal peaks would explain it (more average current drawn from the bias node), but this is **not verified**. At 3.5 A the bias fell **below 1500 mV**, so the first limit (1500 mV) flagged every loaded channel as `BIAS` and would have **blocked the gain calibration**.
 
-**Decision:** `BIAS_MIN_MV` changed from 1500 to **1400 mV** in [`src/app_config.h`](../src/app_config.h), based on these measurements. The check still catches what it is for: an unplugged CT (pin near 0 V) or a broken bias divider. The drop at higher currents (10-24 A) has not been measured and must be checked before relying on the limit there. Options for a board revision: higher-voltage or low-leakage clamp, or a lower-impedance bias.
+**Decision:** `BIAS_MIN_MV` changed from 1500 to **1400 mV** in [`src/app_config.h`](../src/app_config.h), based on these measurements. The check still catches what it is for: an unplugged CT (pin near 0 V) or a broken bias divider. The drop at higher currents (10-24 A) has not been measured and must be checked before relying on the limit there. Hardware fix for the next board revision: [06_HARDWARE_IMPROVEMENTS.md, HW-1](06_HARDWARE_IMPROVEMENTS.md#hw-1---bias-too-low-and-pulled-down-by-the-load-current-priority-high).
 
 ---
 

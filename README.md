@@ -38,6 +38,7 @@ Each CT plugs into a 3.5 mm jack: **sleeve = 1.65 V bias** (12 k / 12 k from 3.3
 | [03 Calibration manual](docs/03_CALIBRATION_MANUAL.md) | step-by-step calibration procedure, messages, record sheet |
 | [04 Test and debug report](docs/04_TEST_AND_DEBUG_REPORT.md) | bench tests, findings, problems and resolutions, accuracy statement |
 | [05 OLED display](docs/05_OLED_DISPLAY.md) | module, init sequence, screen layout, failure behaviour |
+| [06 Hardware improvements](docs/06_HARDWARE_IMPROVEMENTS.md) | next-revision fixes from the bench findings: bias drop (clamp/bias), ADC-pin capacitor, range, installation |
 | [SCT-013-030 datasheet](docs/datasheet/SCT-013-030_datasheet.pdf) | YHDC |
 | [OLED datasheet](docs/datasheet/DM-OLED096-636_OLED_datasheet.pdf) | DM-OLED096-636 / SSD1315 |
 
