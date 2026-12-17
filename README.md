@@ -92,3 +92,7 @@ The CT clamps around an insulated conductor and has a built-in burden resistor. 
 
 ## Author
 **erpawan-tech**
+
+## License
+
+[MIT](LICENSE) (c) 2026 Pawan Singh. The datasheets in `docs/datasheet/` are the property of their manufacturers (YHDC, DisplayModule) and are not covered by this license.
