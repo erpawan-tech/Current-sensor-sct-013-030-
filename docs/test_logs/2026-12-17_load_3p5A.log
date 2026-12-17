@@ -1,0 +1,300 @@
+﻿# SCT-013-030 bench log, 2026-12-17, extract of the current-channel lines (one block every 10 s)
+# columns: PC time, board uptime [s], channel, off=DC bias mV, rms_pin=AC rms at the pin mV, pk=min/max mV, ind=indicative amps (datasheet 0.030 A/mV), flags
+# flags: 0x50 = NO_FREQ + NOT_CAL (no current), 0x10 = NOT_CAL, 0x18 = NOT_CAL + OFFSET_BAD (bias < 1500 mV)
+# sequence: same ~3.5 A load, 1 turn, moved R -> Y -> B; clamp meter 3.5 A (read on Y). B 12:27-12:31: clamp not fully closed (reads ~2.9 A).
+12:22:18.582  [     0.823] I meas    : I_R off=1493.1 rms_pin=118.3 rms_sens=118.3 pk=1320/1656 val=n/a NOT_CALIBRATED ind=3.55 flags=0x18
+12:22:18.600  [     0.826] I meas    : I_Y off=1511.1 rms_pin=1.5 rms_sens=1.5 pk=1509/1517 val=n/a NOT_CALIBRATED ind=0.02 flags=0x50
+12:22:18.629  [     0.828] I meas    : I_B off=1509.4 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:22:18.629  [     0.828] I meas    : f(I-ref) R/Y/B = 49.96/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=1
+12:22:28.700  [    10.941] I meas    : I_R off=1493.2 rms_pin=117.2 rms_sens=117.2 pk=1321/1654 val=n/a NOT_CALIBRATED ind=3.52 flags=0x18
+12:22:28.718  [    10.942] I meas    : I_Y off=1510.9 rms_pin=1.2 rms_sens=1.2 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:22:28.750  [    10.943] I meas    : I_B off=1509.2 rms_pin=0.6 rms_sens=0.6 pk=1508/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:22:28.751  [    10.943] I meas    : f(I-ref) R/Y/B = 49.95/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=47
+12:22:38.827  [    21.061] I meas    : I_R off=1493.6 rms_pin=116.9 rms_sens=116.9 pk=1321/1654 val=n/a NOT_CALIBRATED ind=3.51 flags=0x18
+12:22:38.843  [    21.062] I meas    : I_Y off=1511.0 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:22:38.868  [    21.062] I meas    : I_B off=1509.3 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:22:38.879  [    21.063] I meas    : f(I-ref) R/Y/B = 49.94/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=93
+12:22:48.949  [    31.181] I meas    : I_R off=1493.1 rms_pin=116.5 rms_sens=116.5 pk=1321/1654 val=n/a NOT_CALIBRATED ind=3.49 flags=0x18
+12:22:48.963  [    31.182] I meas    : I_Y off=1510.8 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:22:48.987  [    31.183] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1507/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:22:48.995  [    31.183] I meas    : f(I-ref) R/Y/B = 49.94/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=139
+12:22:59.070  [    41.301] I meas    : I_R off=1493.5 rms_pin=116.0 rms_sens=116.0 pk=1321/1652 val=n/a NOT_CALIBRATED ind=3.48 flags=0x18
+12:22:59.088  [    41.302] I meas    : I_Y off=1511.1 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:22:59.101  [    41.302] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:22:59.117  [    41.303] I meas    : f(I-ref) R/Y/B = 49.96/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=185
+12:23:09.190  [    51.422] I meas    : I_R off=1493.3 rms_pin=116.0 rms_sens=116.0 pk=1321/1652 val=n/a NOT_CALIBRATED ind=3.48 flags=0x18
+12:23:09.210  [    51.423] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:23:09.230  [    51.423] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1507/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:23:09.234  [    51.424] I meas    : f(I-ref) R/Y/B = 49.92/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=231
+12:23:19.310  [    61.542] I meas    : I_R off=1493.2 rms_pin=116.0 rms_sens=116.0 pk=1321/1651 val=n/a NOT_CALIBRATED ind=3.48 flags=0x18
+12:23:19.325  [    61.543] I meas    : I_Y off=1510.8 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:23:19.345  [    61.543] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:23:19.356  [    61.544] I meas    : f(I-ref) R/Y/B = 49.95/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=277
+12:23:29.421  [    71.661] I meas    : I_R off=1493.1 rms_pin=115.8 rms_sens=115.8 pk=1321/1651 val=n/a NOT_CALIBRATED ind=3.47 flags=0x18
+12:23:29.446  [    71.663] I meas    : I_Y off=1510.7 rms_pin=1.2 rms_sens=1.2 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:23:29.463  [    71.663] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:23:29.478  [    71.664] I meas    : f(I-ref) R/Y/B = 49.98/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=323
+12:23:39.548  [    81.781] I meas    : I_R off=1493.5 rms_pin=116.2 rms_sens=116.2 pk=1321/1652 val=n/a NOT_CALIBRATED ind=3.49 flags=0x18
+12:23:39.564  [    81.782] I meas    : I_Y off=1511.0 rms_pin=1.2 rms_sens=1.2 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:23:39.581  [    81.782] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:23:39.598  [    81.783] I meas    : f(I-ref) R/Y/B = 49.98/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=369
+12:23:49.665  [    91.901] I meas    : I_R off=1493.7 rms_pin=116.5 rms_sens=116.5 pk=1321/1655 val=n/a NOT_CALIBRATED ind=3.49 flags=0x18
+12:23:49.690  [    91.903] I meas    : I_Y off=1511.3 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:23:49.709  [    91.903] I meas    : I_B off=1509.4 rms_pin=0.8 rms_sens=0.8 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:23:49.714  [    91.904] I meas    : f(I-ref) R/Y/B = 49.98/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=415
+12:23:59.789  [   102.021] I meas    : I_R off=1508.0 rms_pin=1.7 rms_sens=1.7 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:23:59.807  [   102.022] I meas    : I_Y off=1511.2 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:23:59.826  [   102.023] I meas    : I_B off=1509.4 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:23:59.831  [   102.023] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=461
+12:24:09.905  [   112.141] I meas    : I_R off=1493.3 rms_pin=116.9 rms_sens=116.9 pk=1321/1654 val=n/a NOT_CALIBRATED ind=3.51 flags=0x18
+12:24:09.929  [   112.142] I meas    : I_Y off=1511.1 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:24:09.949  [   112.142] I meas    : I_B off=1509.3 rms_pin=0.7 rms_sens=0.7 pk=1508/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:24:09.957  [   112.143] I meas    : f(I-ref) R/Y/B = 49.98/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=507
+12:24:20.015  [   122.261] I meas    : I_R off=1493.0 rms_pin=116.9 rms_sens=116.9 pk=1321/1654 val=n/a NOT_CALIBRATED ind=3.51 flags=0x18
+12:24:20.048  [   122.262] I meas    : I_Y off=1510.8 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:24:20.063  [   122.262] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1505/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:24:20.072  [   122.263] I meas    : f(I-ref) R/Y/B = 49.98/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=553
+12:24:30.137  [   132.382] I meas    : I_R off=1493.0 rms_pin=116.9 rms_sens=116.9 pk=1320/1655 val=n/a NOT_CALIBRATED ind=3.51 flags=0x18
+12:24:30.169  [   132.383] I meas    : I_Y off=1510.7 rms_pin=1.2 rms_sens=1.2 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:24:30.186  [   132.384] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1505/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:24:30.198  [   132.385] I meas    : f(I-ref) R/Y/B = 50.00/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=599
+12:24:40.257  [   142.501] I meas    : I_R off=1493.5 rms_pin=117.2 rms_sens=117.2 pk=1321/1656 val=n/a NOT_CALIBRATED ind=3.52 flags=0x18
+12:24:40.290  [   142.502] I meas    : I_Y off=1511.2 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:24:40.305  [   142.502] I meas    : I_B off=1509.4 rms_pin=0.7 rms_sens=0.7 pk=1508/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:24:40.305  [   142.503] I meas    : f(I-ref) R/Y/B = 49.99/0.00/0.00 Hz cycles=10/0/0 window=440 rows 220 ms seq=645
+12:24:50.383  [   152.622] I meas    : I_R off=1507.7 rms_pin=2.0 rms_sens=2.0 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:24:50.400  [   152.623] I meas    : I_Y off=1511.0 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:24:50.414  [   152.623] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:24:50.433  [   152.624] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=691
+12:25:00.505  [   162.742] I meas    : I_R off=1507.0 rms_pin=2.6 rms_sens=2.6 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:00.524  [   162.743] I meas    : I_Y off=1510.8 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:00.547  [   162.743] I meas    : I_B off=1509.1 rms_pin=0.8 rms_sens=0.8 pk=1500/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:00.552  [   162.744] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=737
+12:25:10.619  [   172.861] I meas    : I_R off=1507.5 rms_pin=2.2 rms_sens=2.2 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:10.638  [   172.862] I meas    : I_Y off=1510.8 rms_pin=1.2 rms_sens=1.2 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:10.670  [   172.863] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:10.678  [   172.864] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=783
+12:25:20.747  [   182.981] I meas    : I_R off=1507.6 rms_pin=2.1 rms_sens=2.1 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:20.760  [   182.982] I meas    : I_Y off=1511.0 rms_pin=1.2 rms_sens=1.2 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:20.789  [   182.983] I meas    : I_B off=1509.2 rms_pin=0.8 rms_sens=0.8 pk=1504/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:20.789  [   182.983] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=829
+12:25:30.870  [   193.101] I meas    : I_R off=1507.8 rms_pin=1.9 rms_sens=1.9 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:30.886  [   193.103] I meas    : I_Y off=1511.0 rms_pin=1.2 rms_sens=1.2 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:30.903  [   193.103] I meas    : I_B off=1509.3 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:30.918  [   193.104] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=875
+12:25:40.981  [   203.221] I meas    : I_R off=1507.5 rms_pin=2.3 rms_sens=2.3 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:41.009  [   203.222] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:25:41.027  [   203.223] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:41.027  [   203.223] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=921
+12:25:51.106  [   213.341] I meas    : I_R off=1507.5 rms_pin=2.3 rms_sens=2.3 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:51.122  [   213.342] I meas    : I_Y off=1498.4 rms_pin=118.9 rms_sens=118.9 pk=1322/1661 val=n/a NOT_CALIBRATED ind=3.57 flags=0x18
+12:25:51.140  [   213.343] I meas    : I_B off=1509.2 rms_pin=0.8 rms_sens=0.8 pk=1500/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:25:51.153  [   213.343] I meas    : f(I-ref) R/Y/B = 0.00/49.97/0.00 Hz cycles=0/10/0 window=440 rows 220 ms seq=967
+12:26:01.222  [   223.461] I meas    : I_R off=1507.2 rms_pin=2.5 rms_sens=2.5 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:01.247  [   223.462] I meas    : I_Y off=1498.0 rms_pin=118.6 rms_sens=118.6 pk=1322/1661 val=n/a NOT_CALIBRATED ind=3.56 flags=0x18
+12:26:01.263  [   223.463] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1507/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:01.273  [   223.463] I meas    : f(I-ref) R/Y/B = 0.00/49.96/0.00 Hz cycles=0/10/0 window=440 rows 220 ms seq=1013
+12:26:11.343  [   233.581] I meas    : I_R off=1507.6 rms_pin=2.1 rms_sens=2.1 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:11.358  [   233.582] I meas    : I_Y off=1498.3 rms_pin=117.9 rms_sens=117.9 pk=1322/1661 val=n/a NOT_CALIBRATED ind=3.54 flags=0x18
+12:26:11.390  [   233.583] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:11.390  [   233.583] I meas    : f(I-ref) R/Y/B = 0.00/49.94/0.00 Hz cycles=0/10/0 window=440 rows 220 ms seq=1059
+12:26:21.470  [   243.701] I meas    : I_R off=1507.0 rms_pin=2.7 rms_sens=2.7 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.02 flags=0x50
+12:26:21.486  [   243.702] I meas    : I_Y off=1498.2 rms_pin=117.4 rms_sens=117.4 pk=1326/1661 val=n/a NOT_CALIBRATED ind=3.52 flags=0x18
+12:26:21.502  [   243.703] I meas    : I_B off=1509.1 rms_pin=0.8 rms_sens=0.8 pk=1500/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:21.519  [   243.703] I meas    : f(I-ref) R/Y/B = 0.00/49.97/0.00 Hz cycles=0/9/0 window=440 rows 220 ms seq=1105
+12:26:31.577  [   253.821] I meas    : I_R off=1507.4 rms_pin=2.3 rms_sens=2.3 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:31.609  [   253.822] I meas    : I_Y off=1498.4 rms_pin=117.3 rms_sens=117.3 pk=1326/1661 val=n/a NOT_CALIBRATED ind=3.52 flags=0x18
+12:26:31.626  [   253.823] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1507/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:31.634  [   253.823] I meas    : f(I-ref) R/Y/B = 0.00/49.95/0.00 Hz cycles=0/10/0 window=440 rows 220 ms seq=1151
+12:26:41.710  [   263.941] I meas    : I_R off=1507.6 rms_pin=2.1 rms_sens=2.1 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:41.726  [   263.942] I meas    : I_Y off=1498.6 rms_pin=117.6 rms_sens=117.6 pk=1326/1659 val=n/a NOT_CALIBRATED ind=3.53 flags=0x18
+12:26:41.744  [   263.943] I meas    : I_B off=1509.3 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:41.757  [   263.943] I meas    : f(I-ref) R/Y/B = 0.00/49.93/0.00 Hz cycles=0/10/0 window=440 rows 220 ms seq=1197
+12:26:51.823  [   274.061] I meas    : I_R off=1507.2 rms_pin=2.5 rms_sens=2.5 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:51.847  [   274.062] I meas    : I_Y off=1502.9 rms_pin=101.4 rms_sens=101.4 pk=1329/1659 val=n/a NOT_CALIBRATED ind=3.04 flags=0x10
+12:26:51.866  [   274.063] I meas    : I_B off=1509.1 rms_pin=0.6 rms_sens=0.6 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:26:51.871  [   274.063] I meas    : f(I-ref) R/Y/B = 0.00/50.75/0.00 Hz cycles=0/10/0 window=440 rows 220 ms seq=1243
+12:27:01.951  [   284.181] I meas    : I_R off=1506.8 rms_pin=2.9 rms_sens=2.9 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.03 flags=0x50
+12:27:01.969  [   284.182] I meas    : I_Y off=1510.7 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:27:01.989  [   284.183] I meas    : I_B off=1499.5 rms_pin=95.6 rms_sens=95.6 pk=1359/1635 val=n/a NOT_CALIBRATED ind=2.87 flags=0x18
+12:27:01.989  [   284.183] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.94 Hz cycles=0/0/10 window=440 rows 220 ms seq=1289
+12:27:12.059  [   294.301] I meas    : I_R off=1507.1 rms_pin=2.6 rms_sens=2.6 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:27:12.090  [   294.302] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:27:12.105  [   294.303] I meas    : I_B off=1499.6 rms_pin=95.6 rms_sens=95.6 pk=1359/1633 val=n/a NOT_CALIBRATED ind=2.87 flags=0x18
+12:27:12.117  [   294.303] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.94 Hz cycles=0/0/10 window=440 rows 220 ms seq=1335
+12:27:22.188  [   304.421] I meas    : I_R off=1506.5 rms_pin=3.0 rms_sens=3.0 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.04 flags=0x50
+12:27:22.204  [   304.423] I meas    : I_Y off=1510.7 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:27:22.219  [   304.423] I meas    : I_B off=1499.7 rms_pin=95.5 rms_sens=95.5 pk=1359/1634 val=n/a NOT_CALIBRATED ind=2.86 flags=0x18
+12:27:22.236  [   304.424] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.95 Hz cycles=0/0/10 window=440 rows 220 ms seq=1381
+12:27:32.309  [   314.541] I meas    : I_R off=1507.5 rms_pin=2.2 rms_sens=2.2 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:27:32.328  [   314.542] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:27:32.350  [   314.543] I meas    : I_B off=1509.2 rms_pin=0.8 rms_sens=0.8 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:27:32.354  [   314.543] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1427
+12:27:42.430  [   324.662] I meas    : I_R off=1506.9 rms_pin=2.7 rms_sens=2.7 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:27:42.450  [   324.663] I meas    : I_Y off=1510.8 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:27:42.469  [   324.663] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:27:42.469  [   324.664] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1473
+12:27:52.546  [   334.782] I meas    : I_R off=1507.0 rms_pin=2.7 rms_sens=2.7 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.02 flags=0x50
+12:27:52.559  [   334.783] I meas    : I_Y off=1510.8 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:27:52.575  [   334.784] I meas    : I_B off=1509.1 rms_pin=0.8 rms_sens=0.8 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:27:52.592  [   334.784] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1519
+12:28:02.670  [   344.902] I meas    : I_R off=1506.6 rms_pin=2.9 rms_sens=2.9 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.03 flags=0x50
+12:28:02.687  [   344.903] I meas    : I_Y off=1510.6 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:02.701  [   344.903] I meas    : I_B off=1509.0 rms_pin=0.7 rms_sens=0.7 pk=1505/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:02.718  [   344.904] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1565
+12:28:12.780  [   355.022] I meas    : I_R off=1507.8 rms_pin=2.0 rms_sens=2.0 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:12.810  [   355.023] I meas    : I_Y off=1511.1 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:28:12.825  [   355.023] I meas    : I_B off=1509.3 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:12.825  [   355.024] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1611
+12:28:22.934  [   365.141] I meas    : I_R off=1507.4 rms_pin=2.3 rms_sens=2.3 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:22.942  [   365.143] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:28:22.949  [   365.143] I meas    : I_B off=1509.2 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:22.958  [   365.144] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1657
+12:28:33.024  [   375.261] I meas    : I_R off=1507.1 rms_pin=2.7 rms_sens=2.7 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.02 flags=0x50
+12:28:33.048  [   375.262] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:33.064  [   375.263] I meas    : I_B off=1509.2 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:33.072  [   375.263] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1703
+12:28:43.150  [   385.382] I meas    : I_R off=1506.8 rms_pin=2.8 rms_sens=2.8 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.03 flags=0x50
+12:28:43.168  [   385.383] I meas    : I_Y off=1510.8 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:43.188  [   385.384] I meas    : I_B off=1509.1 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:43.199  [   385.384] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1749
+12:28:53.268  [   395.501] I meas    : I_R off=1507.0 rms_pin=2.7 rms_sens=2.7 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.02 flags=0x50
+12:28:53.289  [   395.502] I meas    : I_Y off=1510.8 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:28:53.304  [   395.503] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1507/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:28:53.304  [   395.503] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1795
+12:29:03.383  [   405.622] I meas    : I_R off=1506.5 rms_pin=3.0 rms_sens=3.0 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.04 flags=0x50
+12:29:03.410  [   405.623] I meas    : I_Y off=1510.5 rms_pin=1.2 rms_sens=1.2 pk=1508/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:29:03.425  [   405.623] I meas    : I_B off=1508.9 rms_pin=0.8 rms_sens=0.8 pk=1505/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:29:03.425  [   405.624] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1841
+12:29:13.499  [   415.741] I meas    : I_R off=1507.1 rms_pin=2.6 rms_sens=2.6 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:29:13.518  [   415.742] I meas    : I_Y off=1510.8 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:29:13.548  [   415.742] I meas    : I_B off=1509.1 rms_pin=0.8 rms_sens=0.8 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:29:13.551  [   415.743] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1887
+12:29:23.630  [   425.862] I meas    : I_R off=1507.4 rms_pin=2.3 rms_sens=2.3 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:29:23.650  [   425.863] I meas    : I_Y off=1511.0 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:29:23.670  [   425.864] I meas    : I_B off=1509.3 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:29:23.676  [   425.864] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1933
+12:29:33.736  [   435.981] I meas    : I_R off=1507.5 rms_pin=2.4 rms_sens=2.4 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:29:33.768  [   435.982] I meas    : I_Y off=1511.0 rms_pin=1.3 rms_sens=1.3 pk=1508/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:29:33.788  [   435.983] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:29:33.788  [   435.983] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=1979
+12:29:43.862  [   446.101] I meas    : I_R off=1507.7 rms_pin=2.0 rms_sens=2.0 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:29:43.879  [   446.102] I meas    : I_Y off=1511.2 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:29:43.894  [   446.103] I meas    : I_B off=1509.4 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:29:43.913  [   446.103] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2025
+12:29:53.982  [   456.221] I meas    : I_R off=1507.5 rms_pin=2.3 rms_sens=2.3 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:29:53.996  [   456.222] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:29:54.029  [   456.223] I meas    : I_B off=1499.5 rms_pin=97.7 rms_sens=97.7 pk=1355/1639 val=n/a NOT_CALIBRATED ind=2.93 flags=0x18
+12:29:54.029  [   456.223] I meas    : f(I-ref) R/Y/B = 0.00/0.00/50.02 Hz cycles=0/0/10 window=440 rows 220 ms seq=2071
+12:30:04.097  [   466.342] I meas    : I_R off=1507.3 rms_pin=2.4 rms_sens=2.4 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:30:04.129  [   466.343] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:30:04.143  [   466.343] I meas    : I_B off=1509.2 rms_pin=0.8 rms_sens=0.8 pk=1505/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:30:04.143  [   466.344] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2117
+12:30:14.229  [   476.461] I meas    : I_R off=1507.9 rms_pin=1.8 rms_sens=1.8 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:30:14.245  [   476.462] I meas    : I_Y off=1511.3 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:30:14.263  [   476.463] I meas    : I_B off=1509.5 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:30:14.277  [   476.463] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2163
+12:30:31.573  [   486.581] I meas    : I_R off=1507.6 rms_pin=2.2 rms_sens=2.2 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:30:31.596  [   486.582] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:30:31.603  [   486.583] I meas    : I_B off=1509.1 rms_pin=0.8 rms_sens=0.8 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:30:31.613  [   486.583] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2209
+12:30:34.462  [   496.701] I meas    : I_R off=1507.5 rms_pin=2.2 rms_sens=2.2 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:30:34.478  [   496.702] I meas    : I_Y off=1511.0 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:30:34.510  [   496.703] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:30:34.510  [   496.703] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2255
+12:30:44.602  [   506.821] I meas    : I_R off=1507.5 rms_pin=2.3 rms_sens=2.3 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:30:44.622  [   506.822] I meas    : I_Y off=1511.1 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:30:44.626  [   506.822] I meas    : I_B off=1500.2 rms_pin=97.9 rms_sens=97.9 pk=1357/1638 val=n/a NOT_CALIBRATED ind=2.94 flags=0x10
+12:30:44.637  [   506.823] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.93 Hz cycles=0/0/9 window=440 rows 220 ms seq=2301
+12:30:54.705  [   516.941] I meas    : I_R off=1508.3 rms_pin=1.2 rms_sens=1.2 pk=1500/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:30:54.719  [   516.942] I meas    : I_Y off=1511.5 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:30:54.737  [   516.943] I meas    : I_B off=1509.5 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:30:54.753  [   516.943] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2347
+12:31:04.827  [   527.061] I meas    : I_R off=1507.6 rms_pin=2.1 rms_sens=2.1 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:04.839  [   527.062] I meas    : I_Y off=1511.0 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:31:04.855  [   527.063] I meas    : I_B off=1499.5 rms_pin=97.3 rms_sens=97.3 pk=1357/1638 val=n/a NOT_CALIBRATED ind=2.92 flags=0x18
+12:31:04.875  [   527.063] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.98 Hz cycles=0/0/8 window=440 rows 220 ms seq=2393
+12:31:14.939  [   537.181] I meas    : I_R off=1506.9 rms_pin=2.8 rms_sens=2.8 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.03 flags=0x50
+12:31:14.969  [   537.182] I meas    : I_Y off=1510.7 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:14.987  [   537.183] I meas    : I_B off=1509.1 rms_pin=0.7 rms_sens=0.7 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:14.987  [   537.183] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2439
+12:31:25.064  [   547.301] I meas    : I_R off=1507.4 rms_pin=2.4 rms_sens=2.4 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:25.088  [   547.302] I meas    : I_Y off=1511.0 rms_pin=1.2 rms_sens=1.2 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:25.109  [   547.303] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1507/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:25.113  [   547.303] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2485
+12:31:35.185  [   557.421] I meas    : I_R off=1507.6 rms_pin=2.2 rms_sens=2.2 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:35.209  [   557.422] I meas    : I_Y off=1511.1 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:35.222  [   557.423] I meas    : I_B off=1509.3 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:35.231  [   557.423] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2531
+12:31:45.301  [   567.541] I meas    : I_R off=1507.7 rms_pin=2.1 rms_sens=2.1 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:45.325  [   567.542] I meas    : I_Y off=1511.0 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:31:45.341  [   567.543] I meas    : I_B off=1509.3 rms_pin=0.8 rms_sens=0.8 pk=1508/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:45.357  [   567.543] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2577
+12:31:55.428  [   577.662] I meas    : I_R off=1506.7 rms_pin=2.9 rms_sens=2.9 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.04 flags=0x50
+12:31:55.444  [   577.663] I meas    : I_Y off=1510.7 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:31:55.469  [   577.663] I meas    : I_B off=1509.0 rms_pin=0.7 rms_sens=0.7 pk=1505/1511 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:31:55.476  [   577.663] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2623
+12:32:05.551  [   587.782] I meas    : I_R off=1507.6 rms_pin=2.2 rms_sens=2.2 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:05.565  [   587.783] I meas    : I_Y off=1511.2 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:32:05.590  [   587.784] I meas    : I_B off=1509.3 rms_pin=0.9 rms_sens=0.9 pk=1500/1512 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:32:05.596  [   587.784] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2669
+12:32:15.669  [   597.902] I meas    : I_R off=1507.3 rms_pin=2.3 rms_sens=2.3 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:15.686  [   597.903] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:32:15.701  [   597.903] I meas    : I_B off=1509.2 rms_pin=0.8 rms_sens=0.8 pk=1504/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:15.717  [   597.904] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2715
+12:32:25.780  [   608.021] I meas    : I_R off=1507.1 rms_pin=2.6 rms_sens=2.6 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:25.796  [   608.022] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:25.829  [   608.023] I meas    : I_B off=1509.2 rms_pin=0.8 rms_sens=0.8 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:25.832  [   608.023] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2761
+12:32:35.906  [   618.142] I meas    : I_R off=1506.2 rms_pin=3.2 rms_sens=3.2 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.06 flags=0x50
+12:32:35.925  [   618.143] I meas    : I_Y off=1510.5 rms_pin=1.2 rms_sens=1.2 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:35.940  [   618.143] I meas    : I_B off=1508.9 rms_pin=0.9 rms_sens=0.9 pk=1500/1512 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:32:35.956  [   618.144] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2807
+12:32:46.021  [   628.262] I meas    : I_R off=1507.3 rms_pin=2.4 rms_sens=2.4 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:46.037  [   628.263] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:32:46.068  [   628.263] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1505/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:46.071  [   628.264] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2853
+12:32:56.148  [   638.382] I meas    : I_R off=1507.4 rms_pin=2.4 rms_sens=2.4 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:56.162  [   638.383] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:32:56.190  [   638.384] I meas    : I_B off=1509.2 rms_pin=0.7 rms_sens=0.7 pk=1508/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:32:56.192  [   638.384] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2899
+12:33:06.263  [   648.501] I meas    : I_R off=1507.9 rms_pin=1.8 rms_sens=1.8 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:33:06.289  [   648.502] I meas    : I_Y off=1511.2 rms_pin=1.4 rms_sens=1.4 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.02 flags=0x50
+12:33:06.305  [   648.503] I meas    : I_B off=1509.3 rms_pin=0.8 rms_sens=0.8 pk=1507/1512 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:33:06.305  [   648.503] I meas    : f(I-ref) R/Y/B = 0.00/0.00/0.00 Hz cycles=0/0/0 window=440 rows 220 ms seq=2945
+12:33:16.385  [   658.621] I meas    : I_R off=1507.2 rms_pin=2.6 rms_sens=2.6 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:33:16.401  [   658.623] I meas    : I_Y off=1510.9 rms_pin=1.4 rms_sens=1.4 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.02 flags=0x50
+12:33:16.420  [   658.623] I meas    : I_B off=1494.9 rms_pin=119.2 rms_sens=119.2 pk=1321/1658 val=n/a NOT_CALIBRATED ind=3.58 flags=0x18
+12:33:16.437  [   658.624] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.98 Hz cycles=0/0/10 window=440 rows 220 ms seq=2991
+12:33:26.502  [   668.741] I meas    : I_R off=1507.5 rms_pin=2.2 rms_sens=2.2 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:33:26.527  [   668.742] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:33:26.550  [   668.743] I meas    : I_B off=1495.5 rms_pin=118.3 rms_sens=118.3 pk=1321/1658 val=n/a NOT_CALIBRATED ind=3.55 flags=0x18
+12:33:26.556  [   668.743] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.95 Hz cycles=0/0/10 window=440 rows 220 ms seq=3037
+12:33:36.627  [   678.861] I meas    : I_R off=1507.0 rms_pin=2.6 rms_sens=2.6 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:33:36.638  [   678.863] I meas    : I_Y off=1510.8 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:33:36.670  [   678.863] I meas    : I_B off=1495.0 rms_pin=118.8 rms_sens=118.8 pk=1321/1658 val=n/a NOT_CALIBRATED ind=3.56 flags=0x18
+12:33:36.670  [   678.864] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.95 Hz cycles=0/0/10 window=440 rows 220 ms seq=3083
+12:33:46.748  [   688.981] I meas    : I_R off=1507.2 rms_pin=2.6 rms_sens=2.6 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:33:46.768  [   688.982] I meas    : I_Y off=1510.9 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:33:46.785  [   688.983] I meas    : I_B off=1495.4 rms_pin=117.9 rms_sens=117.9 pk=1321/1658 val=n/a NOT_CALIBRATED ind=3.54 flags=0x18
+12:33:46.794  [   688.983] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.94 Hz cycles=0/0/10 window=440 rows 220 ms seq=3129
+12:33:56.867  [   699.101] I meas    : I_R off=1507.3 rms_pin=2.4 rms_sens=2.4 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:33:56.888  [   699.102] I meas    : I_Y off=1511.0 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:33:56.907  [   699.103] I meas    : I_B off=1495.6 rms_pin=116.8 rms_sens=116.8 pk=1321/1656 val=n/a NOT_CALIBRATED ind=3.51 flags=0x18
+12:33:56.907  [   699.103] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.97 Hz cycles=0/0/10 window=440 rows 220 ms seq=3175
+12:34:06.982  [   709.221] I meas    : I_R off=1508.0 rms_pin=1.6 rms_sens=1.6 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:34:07.008  [   709.222] I meas    : I_Y off=1511.4 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:34:07.027  [   709.223] I meas    : I_B off=1496.3 rms_pin=116.7 rms_sens=116.7 pk=1326/1658 val=n/a NOT_CALIBRATED ind=3.50 flags=0x18
+12:34:07.030  [   709.224] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.94 Hz cycles=0/0/10 window=440 rows 220 ms seq=3221
+12:34:17.107  [   719.341] I meas    : I_R off=1507.7 rms_pin=2.1 rms_sens=2.1 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:34:17.129  [   719.343] I meas    : I_Y off=1511.2 rms_pin=1.3 rms_sens=1.3 pk=1509/1516 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:34:17.149  [   719.343] I meas    : I_B off=1496.0 rms_pin=116.8 rms_sens=116.8 pk=1326/1656 val=n/a NOT_CALIBRATED ind=3.50 flags=0x18
+12:34:17.149  [   719.344] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.96 Hz cycles=0/0/10 window=440 rows 220 ms seq=3267
+12:34:27.229  [   729.461] I meas    : I_R off=1507.8 rms_pin=1.9 rms_sens=1.9 pk=1500/1510 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:34:27.247  [   729.462] I meas    : I_Y off=1511.0 rms_pin=1.3 rms_sens=1.3 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.01 flags=0x50
+12:34:27.261  [   729.463] I meas    : I_B off=1495.6 rms_pin=117.2 rms_sens=117.2 pk=1322/1656 val=n/a NOT_CALIBRATED ind=3.51 flags=0x18
+12:34:27.277  [   729.464] I meas    : f(I-ref) R/Y/B = 0.00/0.00/49.93 Hz cycles=0/0/10 window=440 rows 220 ms seq=3313
+12:34:37.347  [   739.580] I meas    : I_R off=1507.1 rms_pin=2.6 rms_sens=2.6 pk=1500/1509 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:34:37.362  [   739.581] I meas    : I_Y off=1510.7 rms_pin=1.2 rms_sens=1.2 pk=1509/1513 val=n/a NOT_CALIBRATED ind=0.00 flags=0x50
+12:34:37.387  [   739.581] I meas    : I_B off=1495.4 rms_pin=117.0 rms_sens=117.0 pk=1326/1655 val=n/a NOT_CALIBRATED ind=3.51 flags=0x18
+12:34:37.387  [   739.582] I meas    : f(I-ref) R/Y/B = 0.00/0.00/50.01 Hz cycles=0/0/4 window=440 rows 220 ms seq=3359

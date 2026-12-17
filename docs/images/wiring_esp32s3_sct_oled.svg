@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1100" height="700" fill="#ffffff"/>
+  <text x="550" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a1a">SCT-013-030 x 3 + OLED  -  connection to ESP32-S3-WROOM-1</text>
+  <text x="550" y="58" text-anchor="middle" font-size="13" fill="#555">Each CT plugs into a 3.5 mm jack. Sleeve = 1.65 V bias, tip = signal. All three signals go to ADC2 (Wi-Fi must stay off).</text>
+
+  <!-- ESP32-S3 -->
+  <rect x="40" y="90" width="230" height="540" rx="10" fill="#eef3fb" stroke="#2b5797" stroke-width="2"/>
+  <text x="155" y="120" text-anchor="middle" font-size="17" font-weight="700" fill="#2b5797">ESP32-S3</text>
+  <text x="155" y="140" text-anchor="middle" font-size="13" fill="#2b5797">WROOM-1 (N16R8)</text>
+  <g font-size="14" fill="#1a1a1a">
+    <text x="258" y="185" text-anchor="end">IO12  ADC2_CH1</text>
+    <text x="258" y="325" text-anchor="end">IO13  ADC2_CH2</text>
+    <text x="258" y="465" text-anchor="end">IO14  ADC2_CH3</text>
+    <text x="258" y="560" text-anchor="end">IO1  SDA</text>
+    <text x="258" y="600" text-anchor="end">IO2  SCL</text>
+    <text x="55" y="240" font-size="12" fill="#555">Power: 3V3, GND</text>
+    <text x="55" y="390" font-size="12" fill="#555">Console UART0:</text>
+    <text x="55" y="407" font-size="12" fill="#555">TX0 IO43 / RX0 IO44</text>
+    <text x="55" y="424" font-size="12" fill="#555">115200 8N1</text>
+  </g>
+  <g fill="#2b5797"><circle cx="270" cy="180" r="4"/><circle cx="270" cy="320" r="4"/><circle cx="270" cy="460" r="4"/><circle cx="270" cy="555" r="4"/><circle cx="270" cy="595" r="4"/></g>
+
+  <!-- Channel template, three times -->
+  <g id="chR">
+    <line x1="270" y1="180" x2="340" y2="180" stroke="#c0392b" stroke-width="2.5"/>
+    <rect x="340" y="120" width="360" height="120" rx="8" fill="#fdf2f0" stroke="#c0392b" stroke-width="1.5"/>
+    <text x="352" y="142" font-size="14" font-weight="700" fill="#c0392b">Front-end  R  (one per phase)</text>
+    <text x="352" y="164" font-size="13" fill="#222">tip  -&gt;  1 k series  -&gt;  ADC pin</text>
+    <text x="352" y="184" font-size="13" fill="#222">3 V zener ADC pin -&gt; GND (over-voltage clamp)</text>
+    <text x="352" y="204" font-size="13" fill="#222">bias: 3.3 V - 12 k - node - 12 k - GND, 10 uF</text>
+    <text x="352" y="224" font-size="13" fill="#222">node 1.65 V -&gt; sleeve;  SMAJ5.0CA TVS tip-sleeve</text>
+    <line x1="700" y1="180" x2="770" y2="180" stroke="#c0392b" stroke-width="2.5"/>
+    <rect x="770" y="155" width="80" height="50" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+    <text x="810" y="176" text-anchor="middle" font-size="12">3.5 mm</text>
+    <text x="810" y="193" text-anchor="middle" font-size="12">jack R</text>
+    <line x1="850" y1="180" x2="905" y2="180" stroke="#555" stroke-width="2" stroke-dasharray="5,3"/>
+    <circle cx="960" cy="180" r="38" fill="none" stroke="#333" stroke-width="9"/>
+    <line x1="960" y1="120" x2="960" y2="240" stroke="#b8860b" stroke-width="5"/>
+    <text x="1012" y="175" font-size="13" font-weight="700">SCT-013-030</text>
+    <text x="1012" y="193" font-size="12" fill="#555">R phase wire</text>
+  </g>
+  <g transform="translate(0,140)">
+    <line x1="270" y1="180" x2="340" y2="180" stroke="#d4a017" stroke-width="2.5"/>
+    <rect x="340" y="120" width="360" height="120" rx="8" fill="#fdf8e8" stroke="#d4a017" stroke-width="1.5"/>
+    <text x="352" y="142" font-size="14" font-weight="700" fill="#a67c00">Front-end  Y  (same circuit)</text>
+    <text x="352" y="164" font-size="13" fill="#222">tip  -&gt;  1 k series  -&gt;  ADC pin</text>
+    <text x="352" y="184" font-size="13" fill="#222">3 V zener ADC pin -&gt; GND (over-voltage clamp)</text>
+    <text x="352" y="204" font-size="13" fill="#222">bias: 3.3 V - 12 k - node - 12 k - GND, 10 uF</text>
+    <text x="352" y="224" font-size="13" fill="#222">node 1.65 V -&gt; sleeve;  SMAJ5.0CA TVS tip-sleeve</text>
+    <line x1="700" y1="180" x2="770" y2="180" stroke="#d4a017" stroke-width="2.5"/>
+    <rect x="770" y="155" width="80" height="50" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+    <text x="810" y="176" text-anchor="middle" font-size="12">3.5 mm</text>
+    <text x="810" y="193" text-anchor="middle" font-size="12">jack Y</text>
+    <line x1="850" y1="180" x2="905" y2="180" stroke="#555" stroke-width="2" stroke-dasharray="5,3"/>
+    <circle cx="960" cy="180" r="38" fill="none" stroke="#333" stroke-width="9"/>
+    <line x1="960" y1="120" x2="960" y2="240" stroke="#b8860b" stroke-width="5"/>
+    <text x="1012" y="175" font-size="13" font-weight="700">SCT-013-030</text>
+    <text x="1012" y="193" font-size="12" fill="#555">Y phase wire</text>
+  </g>
+  <g transform="translate(0,280)">
+    <line x1="270" y1="180" x2="340" y2="180" stroke="#2471a3" stroke-width="2.5"/>
+    <rect x="340" y="120" width="360" height="120" rx="8" fill="#eef5fb" stroke="#2471a3" stroke-width="1.5"/>
+    <text x="352" y="142" font-size="14" font-weight="700" fill="#2471a3">Front-end  B  (same circuit)</text>
+    <text x="352" y="164" font-size="13" fill="#222">tip  -&gt;  1 k series  -&gt;  ADC pin</text>
+    <text x="352" y="184" font-size="13" fill="#222">3 V zener ADC pin -&gt; GND (over-voltage clamp)</text>
+    <text x="352" y="204" font-size="13" fill="#222">bias: 3.3 V - 12 k - node - 12 k - GND, 10 uF</text>
+    <text x="352" y="224" font-size="13" fill="#222">node 1.65 V -&gt; sleeve;  SMAJ5.0CA TVS tip-sleeve</text>
+    <line x1="700" y1="180" x2="770" y2="180" stroke="#2471a3" stroke-width="2.5"/>
+    <rect x="770" y="155" width="80" height="50" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+    <text x="810" y="176" text-anchor="middle" font-size="12">3.5 mm</text>
+    <text x="810" y="193" text-anchor="middle" font-size="12">jack B</text>
+    <line x1="850" y1="180" x2="905" y2="180" stroke="#555" stroke-width="2" stroke-dasharray="5,3"/>
+    <circle cx="960" cy="180" r="38" fill="none" stroke="#333" stroke-width="9"/>
+    <line x1="960" y1="120" x2="960" y2="240" stroke="#b8860b" stroke-width="5"/>
+    <text x="1012" y="175" font-size="13" font-weight="700">SCT-013-030</text>
+    <text x="1012" y="193" font-size="12" fill="#555">B phase wire</text>
+  </g>
+
+  <!-- OLED -->
+  <line x1="270" y1="555" x2="560" y2="555" stroke="#27ae60" stroke-width="2.5"/>
+  <line x1="270" y1="595" x2="560" y2="595" stroke="#8e44ad" stroke-width="2.5"/>
+  <text x="300" y="548" font-size="12" fill="#27ae60">SDA (4.7 k pull-up to 3.3 V)</text>
+  <text x="300" y="612" font-size="12" fill="#8e44ad">SCL (4.7 k pull-up to 3.3 V)</text>
+  <rect x="560" y="520" width="250" height="110" rx="8" fill="#f2f2f2" stroke="#333" stroke-width="1.5"/>
+  <rect x="690" y="535" width="105" height="70" fill="#0b1a2e" stroke="#333"/>
+  <text x="742" y="565" text-anchor="middle" font-size="11" fill="#7fd4ff">R  x.xx A</text>
+  <text x="742" y="582" text-anchor="middle" font-size="11" fill="#7fd4ff">Y  x.xx A</text>
+  <text x="572" y="542" font-size="13" font-weight="700">0.96" OLED</text>
+  <text x="572" y="560" font-size="12">SSD1315, 128x64</text>
+  <text x="572" y="577" font-size="12">I2C addr 0x3C</text>
+  <text x="572" y="594" font-size="12">VCC 3.3 V, GND</text>
+  <text x="572" y="618" font-size="11" fill="#555">pins: GND VCC SCL SDA</text>
+
+  <!-- legend -->
+  <text x="840" y="555" font-size="12" fill="#333">Clamp ONE conductor only.</text>
+  <text x="840" y="573" font-size="12" fill="#333">L and N together cancel (~0 A).</text>
+  <text x="840" y="591" font-size="12" fill="#333">CT output: 30 A -&gt; 1 V rms</text>
+  <text x="840" y="609" font-size="12" fill="#333">(burden resistor inside the CT)</text>
+  <text x="550" y="680" text-anchor="middle" font-size="12" fill="#777">IO35-IO37 are used by the module's PSRAM and must not be used. Pin numbers are set in src/app_config.h only.</text>
+</svg>
